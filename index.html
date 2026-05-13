@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NeoDesk 3D Tech Showcase</title>
+  </head>
+
+  <body>
+    <header class="site-header">
+      <nav class="navbar">
+        <div class="logo">
+          <span class="logo-mark">N</span>
+          <div>
+            <strong>NeoDesk</strong>
+            <small>Future workspace technology</small>
+          </div>
+        </div>
+
+        <div class="nav-links">
+          <a href="#viewer-section">3D Models</a>
+          <a href="#about-section">About</a>
+          <a href="#testing-section">Testing</a>
+          <a href="#references-section">References</a>
+        </div>
+      </nav>
+
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Web 3D Application</p>
+          <h1>NeoDesk 3D Tech Showcase</h1>
+          <p>
+            A fictional technology brand presenting three interactive 3D products:
+            a smart watch, AR glasses and an AI desktop hub.
+          </p>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section id="viewer-section" class="section viewer-layout">
+        <div class="viewer-card">
+          <div id="canvas-container"></div>
+        </div>
+
+        <aside class="control-panel">
+          <h2>Product Gallery</h2>
+
+          <div class="button-grid">
+            <button class="model-btn active" data-product="neowatch">NeoWatch</button>
+            <button class="model-btn" data-product="neolens">NeoLens</button>
+            <button class="model-btn" data-product="neohub">NeoHub</button>
+          </div>
+
+          <h3>Interaction Controls</h3>
+
+          <div class="button-grid">
+            <button id="startAnimation">Start Animation</button>
+            <button id="stopAnimation">Stop Animation</button>
+            <button id="toggleWireframe">Toggle Wireframe</button>
+            <button id="changeMaterial">Change Material</button>
+            <button id="toggleLight">Toggle Light</button>
+            <button id="detailView">Detail View</button>
+          </div>
+
+          <h3>Camera Views</h3>
+
+          <div class="button-grid">
+            <button id="frontView">Front View</button>
+            <button id="sideView">Side View</button>
+            <button id="topView">Top View</button>
+            <button id="resetCamera">Reset Camera</button>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section product-info">
+        <div>
+          <p class="eyebrow">Selected Product</p>
+          <h2 id="productName">NeoWatch</h2>
+          <h3 id="productTagline">A wearable AI assistant for productivity and health.</h3>
+          <p id="productDescription"></p>
+          <p><strong>Materials:</strong> <span id="productMaterials"></span></p>
+          <p><strong>Interaction:</strong> <span id="productInteraction"></span></p>
+        </div>
+
+        <div class="media-box">
+          <img id="productImage" src="/media/neowatch.png" alt="Selected NeoDesk product image" />
+        </div>
+      </section>
+
+      <section id="about-section" class="section text-section">
+  <h2>About This 3D Application</h2>
+
+  <h3>Project Concept</h3>
+  <p>
+    NeoDesk is a fictional future technology brand created for this Web 3D application.
+    The project presents three connected technology products: NeoWatch, NeoLens and
+    NeoHub. I chose a technology theme because it allowed me to use glowing screens,
+    transparent materials, product-specific animations and a dark interface style that
+    matches the 3D models.
+  </p>
+
+  <h3>3D Model Production</h3>
+  <p>
+    I created the three models in Blender and exported them as GLB files for use in
+    Three.js. NeoWatch was built from separate parts including the body, screen, straps,
+    side button and HUD details. NeoLens was built with left and right frames, glass
+    lenses, a bridge, arms, a sensor and a HUD panel. NeoHub was built with a cylindrical
+    body, base, glowing AI ring, screen, speaker grille and LED indicator.
+  </p>
+
+  <h3>Geometry, Materials and Textures</h3>
+  <p>
+    The models use separate mesh components rather than one simple primitive, which makes
+    the objects easier to inspect and improves the quality of the scene. I used dark metal,
+    matte plastic, rubber, transparent glass, emissive cyan screens and a purple status
+    display to create a consistent technology product identity. Product screenshots are
+    also integrated into the interface as media content.
+  </p>
+
+  <h3>Interaction Design</h3>
+  <p>
+    The interface allows users to select between three 3D products, rotate them with Orbit
+    Controls, trigger animations, toggle wireframe mode, change materials, switch lights
+    on and off and move between camera views. The model descriptions are loaded from a
+    JSON file so the product text and media change when the selected model changes.
+  </p>
+
+  <h3>Deeper Understanding</h3>
+  <p>
+    This project goes beyond a basic model viewer by using Three.js, GLB model loading,
+    JSON content loading, post-processing bloom and a custom GLSL shader for the NeoHub
+    AI ring. The shader creates a cyan and purple pulse effect that supports the product
+    story of an active AI desktop assistant.
+  </p>
+
+  <h3>Accessibility and Usability</h3>
+  <p>
+    I used readable text sizes, high contrast colours, clear button labels and focusable
+    HTML buttons. The 3D models are supported by written descriptions so users can still
+    understand the object design and interaction features even if they cannot fully inspect
+    the 3D scene.
+  </p>
+
+  <h3>Testing and Improvements</h3>
+  <p>
+    During testing I checked whether users could find the model selection buttons,
+    understand the interaction controls and use the layout on different screen sizes.
+    Feedback was used to improve button clarity, model positioning, responsive layout and
+    the visibility of product information.
+  </p>
+</section>
+
+      <section id="testing-section" class="section text-section">
+  <h2>Testing Evidence</h2>
+
+  <p>
+    I tested the NeoDesk 3D application to check usability, model loading, interaction
+    controls, responsiveness and clarity of the product information. The testing focused
+    on whether users could understand how to change models, control the scene and use the
+    interface on different devices.
+  </p>
+
+  <h3>Testing Method</h3>
+  <p>
+    I asked three users to complete the same core tasks: open the site, select all three
+    products, rotate the 3D models, use the wireframe button, change the camera view,
+    toggle the lighting and read the product descriptions. Their feedback was recorded
+    and used to improve the application.
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Tester</th>
+        <th>Device / Browser</th>
+        <th>Task Tested</th>
+        <th>Issue Found</th>
+        <th>Change Made</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>User 1</td>
+        <td>MacBook / Safari</td>
+        <td>Model selection and camera controls</td>
+        <td>The model selection buttons were not visually clear enough.</td>
+        <td>I improved the active button styling and made the button groups clearer.</td>
+      </tr>
+      <tr>
+        <td>User 2</td>
+        <td>iPhone / Safari</td>
+        <td>Responsive layout and scrolling</td>
+        <td>The viewer area felt too tall on a small screen.</td>
+        <td>I adjusted the responsive CSS so the 3D canvas height is smaller on mobile.</td>
+      </tr>
+      <tr>
+        <td>User 3</td>
+        <td>Laptop / Chrome</td>
+        <td>Wireframe, lighting and animation controls</td>
+        <td>The purpose of the wireframe and lighting buttons was not immediately obvious.</td>
+        <td>I grouped the controls under clear headings and used direct button labels.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>Evidence Screenshots</h3>
+  <p>
+    Screenshots from testing are stored in the project folder under
+    <strong>public/evidence</strong>. These screenshots show the application running with
+    different products and layouts after improvements were made.
+  </p>
+
+  <div class="evidence-grid">
+    <figure>
+      <img src="/evidence/test-user-1.png" alt="Testing evidence screenshot for User 1" />
+      <figcaption>User 1 testing model selection and camera controls.</figcaption>
+    </figure>
+
+    <figure>
+      <img src="/evidence/test-user-2.png" alt="Testing evidence screenshot for User 2" />
+      <figcaption>User 2 testing the responsive mobile layout.</figcaption>
+    </figure>
+
+    <figure>
+      <img src="/evidence/test-user-3.png" alt="Testing evidence screenshot for User 3" />
+      <figcaption>User 3 testing wireframe, lighting and animation controls.</figcaption>
+    </figure>
+  </div>
+
+  <h3>Impact of Testing</h3>
+  <p>
+    Testing improved the final application by making the interface clearer, improving the
+    model layout, checking that the 3D models loaded correctly and confirming that the
+    interactive controls were understandable. This helped turn the site from a simple
+    model viewer into a more usable Web 3D application.
+  </p>
+</section>
+
+    <section id="references-section" class="section text-section">
+  <h2>References and Statement of Originality</h2>
+
+  <h3>References</h3>
+  <ul>
+    <li>Three.js documentation was used to support the WebGL scene, camera, renderer, GLTFLoader, OrbitControls and animation structure.</li>
+    <li>Vite documentation was used to structure and run the JavaScript development project.</li>
+    <li>Bootstrap was included as a frontend framework dependency for layout support and styling compatibility.</li>
+    <li>Blender was used to create and export the original GLB models used in this project.</li>
+    <li>All product screenshots used in the media panel were captured from my own 3D application.</li>
+  </ul>
+
+  <h3>Statement of Originality</h3>
+  <p>
+    The NeoDesk brand, product names, interface layout, model descriptions and 3D product
+    concepts were created for this assignment. The three 3D models were produced in Blender
+    and exported as GLB files for use in the Three.js application. Any external code,
+    assets or textures added later will be listed in this references section.
+  </p>
+
+  <h3>Assets Created for This Project</h3>
+  <ul>
+    <li>NeoWatch model: <strong>models-source/neowatch.blend</strong> and <strong>public/models/neowatch.glb</strong></li>
+    <li>NeoLens model: <strong>models-source/neolens.blend</strong> and <strong>public/models/neolens.glb</strong></li>
+    <li>NeoHub model: <strong>models-source/neohub.blend</strong> and <strong>public/models/neohub.glb</strong></li>
+    <li>Product data: <strong>public/data/products.json</strong></li>
+    <li>Testing evidence: <strong>public/evidence</strong></li>
+  </ul>
+
+  <h3>Deeper Understanding Summary</h3>
+  <p>
+    This project demonstrates deeper understanding through original Blender modelling,
+    Three.js GLB loading, JSON-based content swapping, camera and light controls, model
+    animation, post-processing bloom and a custom GLSL shader used on the NeoHub AI ring.
+  </p>
+</section>  
+    </main>
+
+    <footer class="footer">
+      <p>NeoDesk 3D Tech Showcase — 3D Apps Assignment</p>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
