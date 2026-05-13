@@ -4,8 +4,8 @@
       "id": "neowatch",
       "name": "NeoWatch",
       "tagline": "A wearable AI assistant for productivity and health.",
-      "model": "/models/neowatch.glb",
-      "image": "/media/neowatch.png",
+      "model": "./models/neowatch.glb",
+      "image": "./media/neowatch.png",
       "description": "NeoWatch is a smart wearable concept with a curved glass screen, soft rubber straps, a side control button and a glowing AI status panel.",
       "materials": "Dark metal body, rubber straps, glossy glass screen and emissive cyan interface.",
       "interaction": "The user can rotate the model, switch wireframe mode, trigger screen glow animation and change camera views."
@@ -14,8 +14,8 @@
       "id": "neolens",
       "name": "NeoLens",
       "tagline": "Augmented reality glasses for digital workspaces.",
-      "model": "/models/neolens.glb",
-      "image": "/media/neolens.png",
+      "model": "./models/neolens.glb",
+      "image": "./media/neolens.png",
       "description": "NeoLens is an AR glasses concept with transparent lenses, a lightweight frame and small front sensors for spatial computing.",
       "materials": "Transparent glass lenses, matte black frame, metallic bridge and emissive HUD display.",
       "interaction": "The user can inspect the glasses from multiple camera angles, toggle HUD material and view wireframe construction."
@@ -24,8 +24,8 @@
       "id": "neohub",
       "name": "NeoHub",
       "tagline": "A desktop AI hub for voice, light and smart device control.",
-      "model": "/models/neohub.glb",
-      "image": "/media/neohub.png",
+      "model": "./models/neohub.glb",
+      "image": "./media/neohub.png",
       "description": "NeoHub is a compact AI speaker and smart control hub with a glowing ring, speaker grille and small status screen.",
       "materials": "Matte plastic shell, metallic speaker grille, emissive light ring and screen texture.",
       "interaction": "The user can trigger a pulse animation, change lighting, switch wireframe mode and inspect details using camera controls."

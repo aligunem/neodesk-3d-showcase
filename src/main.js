@@ -507,7 +507,7 @@ document.querySelector('#resetCamera').addEventListener('click', () => {
 });
 
 async function loadProductData() {
-  const response = await fetch('/data/products.json');
+  const response = await fetch('./data/products.json');
   const data = await response.json();
 
   products = data.products;
